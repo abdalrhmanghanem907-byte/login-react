@@ -1,0 +1,5 @@
+@import "tailwindcss";
+input::placeholder{
+  color: black;
+}
+@custom-variant dark (&:where(.dark, .dark *));
